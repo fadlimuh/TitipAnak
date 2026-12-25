@@ -22,6 +22,8 @@ class LaporanHarianIndex extends Component
 {
     use WithFileUploads;
 
+    private const PERMISSION_BUAT_LAPORAN = 'buat laporan harian';
+
     #[Url(except: '')]
     public string $tanggal = '';
 
